@@ -4,7 +4,7 @@
 - [Introduction](#introduction)
 - [Setup & Installation](#setup--installation)
   - [Prerequisites](#prerequisites)
-- [DEMONSTRATION](#demonstration)
+- [Demonstration](#demonstration)
 
 ---
 
