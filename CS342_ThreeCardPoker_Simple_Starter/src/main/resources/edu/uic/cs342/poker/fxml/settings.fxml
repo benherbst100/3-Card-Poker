@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="edu.uic.cs342.poker.controller.WelcomeController"
+      prefHeight="400.0" prefWidth="600.0"
+      alignment="CENTER" styleClass="screen">
+
+    <HBox alignment="CENTER" spacing="10.0">
+        <VBox alignment="CENTER" spacing="10.0" styleClass="card-back-option">
+            <ImageView fitWidth="70" preserveRatio="true">
+                <image><Image url="@../images/card_backs/back_1.png"/></image>
+            </ImageView>
+            <ToggleButton fx:id="backOne" text="Card Back 1" onAction="#handleChangeBackground"/>
+        </VBox>
+
+        <VBox alignment="CENTER" spacing="10.0" styleClass="card-back-option">
+            <ImageView fitWidth="70" preserveRatio="true">
+                <image><Image url="@../images/card_backs/back_2.png"/></image>
+            </ImageView>
+            <ToggleButton fx:id="backTwo" text="Card Back 2" onAction="#handleChangeBackground"/>
+        </VBox>
+
+        <VBox alignment="CENTER" spacing="10.0" styleClass="card-back-option">
+            <ImageView fitWidth="70" preserveRatio="true">
+                <image><Image url="@../images/card_backs/back_3.png"/></image>
+            </ImageView>
+            <ToggleButton fx:id="backThree" text="Card Back 3" onAction="#handleChangeBackground"/>
+        </VBox>
+
+        <VBox alignment="CENTER" spacing="10.0" styleClass="card-back-option">
+            <ImageView fitWidth="70" preserveRatio="true">
+                <image><Image url="@../images/card_backs/back_4.png"/></image>
+            </ImageView>
+            <ToggleButton fx:id="backFour" text="Card Back 4" onAction="#handleChangeBackground"/>
+        </VBox>
+
+        <VBox alignment="CENTER" spacing="10.0" styleClass="card-back-option">
+            <ImageView fitWidth="70" preserveRatio="true">
+                <image><Image url="@../images/card_backs/back_6.png"/></image>
+            </ImageView>
+            <ToggleButton fx:id="backFive" text="Card Back 5" onAction="#handleChangeBackground"/>
+        </VBox>
+
+        <VBox alignment="CENTER" spacing="10.0" styleClass="card-back-option">
+            <ImageView fitWidth="70" preserveRatio="true">
+                <image><Image url="@../images/card_backs/back_7.png"/></image>
+            </ImageView>
+            <ToggleButton fx:id="backSix" text="Card Back 6" onAction="#handleChangeBackground"/>
+        </VBox>
+
+        <VBox alignment="CENTER" spacing="10.0" styleClass="card-back-option">
+            <ImageView fitWidth="70" preserveRatio="true">
+                <image><Image url="@../images/card_backs/back_8.png"/></image>
+            </ImageView>
+            <ToggleButton fx:id="backSeven" text="Card Back 7" onAction="#handleChangeBackground"/>
+        </VBox>
+
+    </HBox>
+
+    <Label text="Theme" styleClass="screen-title"/>
+    <ToggleButton fx:id="darkMode" text="Dark Mode" onAction="#handleDarkModeToggle"/>
+
+    <Label text="Choose a name for player one."/>
+    <TextField fx:id="player1" promptText="Enter a name for player 1."/>
+
+    <Label text="Choose a name for player two."/>
+    <TextField fx:id="player2" promptText="Enter a name for player 2."/>
+
+    <Button fx:id="back" styleClass="secondary" text="Back" onAction="#handleSettingsBackButton"/>
+
+</VBox>

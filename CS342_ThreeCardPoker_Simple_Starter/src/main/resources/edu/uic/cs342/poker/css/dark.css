@@ -1,0 +1,49 @@
+/* ==========================================================================
+   Three Card Poker - dark theme
+   --------------------------------------------------------------------------
+   Loaded on top of style.css (see SceneNavigator.setDarkMode). It only swaps
+   the palette; all the actual rules live in style.css.
+   ========================================================================== */
+
+.root {
+    -pk-bg:              #15181d;   /* near-black charcoal               */
+    -pk-surface:         #20252c;
+    -pk-border:          #343b45;
+    -pk-text:            #e8e6df;
+    -pk-text-muted:      #9aa19c;
+
+    -pk-primary:         #2f8f5a;
+    -pk-primary-hover:   #38a568;
+    -pk-primary-pressed: #24744a;
+    -pk-on-primary:      #ffffff;
+
+    -pk-secondary:         #2b313a;
+    -pk-secondary-hover:   #353c47;
+    -pk-secondary-pressed: #222830;
+    -pk-on-secondary:      #e8e6df;
+
+    -pk-gold:            #e0b84a;
+    -pk-gold-hover:      #ebc75e;
+    -pk-gold-pressed:    #c79f36;
+    -pk-on-gold:         #1a1608;
+    -pk-shadow:          rgba(0, 0, 0, 0.5);
+
+    /* The felt image doesn't change, so the card slots stay matched to it. */
+    -pk-felt-slot:       #1A8A3B;
+    -pk-felt-text:       #fdfbf3;
+    -pk-felt-muted:      #cfe6d6;
+    -pk-felt-money:      #f3d36b;
+
+    /* Modena: a dark base makes built-in controls switch to light text. */
+    -fx-base:                     #2b313a;
+    -fx-background:               -pk-bg;
+    -fx-control-inner-background: -pk-surface;
+    -fx-accent:                   -pk-primary;
+    -fx-focus-color:              -pk-gold;
+    -fx-light-text-color:         -pk-text;
+}
+
+/* Title glows gold instead of green on the dark background. */
+.welcome-label {
+    -fx-text-fill: -pk-gold;
+}

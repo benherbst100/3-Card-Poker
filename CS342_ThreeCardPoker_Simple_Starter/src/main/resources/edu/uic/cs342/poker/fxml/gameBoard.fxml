@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+
+
+<VBox fx:id="gameBoard" alignment="CENTER" minHeight="700.0" minWidth="900.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="edu.uic.cs342.poker.controller.GameController" styleClass="game-board">
+
+    <!-- Every card (and the deck) sits on a darker "card-slot" spot, styled in style.css.
+         Same spacing in all three rows so the hands line up visually. -->
+    <HBox fx:id="dealerCards" alignment="CENTER" spacing="15.0">
+        <StackPane styleClass="card-slot">
+            <ImageView fx:id="dealerCardOne" fitHeight="150.0" fitWidth="109.0" pickOnBounds="true" preserveRatio="true" visible="false"/>
+        </StackPane>
+        <StackPane styleClass="card-slot">
+            <ImageView fx:id="dealerCardTwo" fitHeight="150.0" fitWidth="109.0" pickOnBounds="true" preserveRatio="true" visible="false"/>
+        </StackPane>
+        <StackPane styleClass="card-slot">
+            <ImageView fx:id="dealerCardThree" fitHeight="150.0" fitWidth="109.0" pickOnBounds="true" preserveRatio="true" visible="false"/>
+        </StackPane>
+    </HBox>
+
+    <!-- Dealer's hand type, or why it didn't qualify. Always takes up its space so the
+         board doesn't jump when the text appears. -->
+    <Label fx:id="dealerResult" styleClass="dealer-result" minHeight="24.0">
+        <VBox.margin><Insets top="6.0"/></VBox.margin>
+    </Label>
+
+    <!-- Gap between the dealer's hand and the deck / betting row. -->
+    <Pane fx:id="spacer" minHeight="24.0" prefHeight="24.0" maxHeight="24.0" />
+
+    <HBox fx:id="middleRow" alignment="CENTER" spacing="40.0">
+        <VBox alignment="CENTER" spacing="10.0">
+            <Label fx:id="playerTurn" styleClass="turn-label"/>
+            <HBox fx:id="bet" alignment="CENTER" spacing="10.0">
+                <!-- snapToTicks + minorTickCount=4 keeps wagers on whole dollars (5, 6, ... 25). -->
+                <Slider fx:id="betSlider" showTickLabels="true" showTickMarks="true" snapToTicks="true" blockIncrement="1" min="5" max="25" value="5" majorTickUnit="5" minorTickCount="4"/>
+                <Button fx:id="ante" onAction="#handleBetButton" text="Ante" />
+                <VBox>
+                    <Button fx:id="pairPlus" onAction="#handlePairPlus" text="Pair Plus" />
+                    <Button fx:id="noBet" styleClass="secondary" onAction="#handlePairPlus" text="No Extra Bet"/>
+                </VBox>
+            </HBox>
+
+            <HBox fx:id="playOrFold" alignment="CENTER" spacing="10.0" visible="false">
+                <Button fx:id="foldHand" styleClass="secondary" onAction="#handlePlayerAction" text="Fold" />
+                <Button fx:id="playHand" onAction="#handlePlayerAction" text="Play Hand" />
+            </HBox>
+            <HBox fx:id="playOrQuit" alignment="CENTER" spacing="10.0" visible="false">
+                <Button fx:id="playAgain" text="Play Again?" onAction="#handleContinueButton"/>
+                <Button fx:id="endGame" styleClass="secondary" text="Main Menu" onAction="#handleEndGameButton"/>
+            </HBox>
+        </VBox>
+        <StackPane styleClass="card-slot">
+            <ImageView fx:id="deck" fitHeight="150.0" fitWidth="109.0" pickOnBounds="true" preserveRatio="true" />
+        </StackPane>
+    </HBox>
+    <HBox alignment="CENTER" spacing="60.0" prefHeight="100.0" prefWidth="200.0">
+        <children>
+           <VBox fx:id="player1Stats" alignment="CENTER" prefHeight="200.0" prefWidth="100.0">
+             <Label fx:id="player1Name" styleClass="player-name"/>
+             <Label fx:id="player1Money" styleClass="player-money"/>
+             <Label text="    "/>
+             <HBox prefHeight="200.0" prefWidth="100.0" spacing="15.0">
+                 <StackPane styleClass="card-slot">
+                     <ImageView fx:id="player1CardOne" fitHeight="150.0" fitWidth="109.0" pickOnBounds="true" preserveRatio="true" visible="false"/>
+                 </StackPane>
+                 <StackPane styleClass="card-slot">
+                     <ImageView fx:id="player1CardTwo" fitHeight="150.0" fitWidth="109.0" pickOnBounds="true" preserveRatio="true" visible="false"/>
+                 </StackPane>
+                 <StackPane styleClass="card-slot">
+                     <ImageView fx:id="player1CardThree" fitHeight="150.0" fitWidth="109.0" pickOnBounds="true" preserveRatio="true" visible="false"/>
+                 </StackPane>
+             </HBox>
+             <Label fx:id="player1Result" text="test" styleClass="player-result"/>
+         </VBox>
+           <VBox fx:id="player2Stats" alignment="CENTER" prefHeight="200.0" prefWidth="100.0">
+              <Label fx:id="player2Name" styleClass="player-name"/>
+              <Label fx:id="player2Money" styleClass="player-money"/>
+              <Label text="    "/>
+              <HBox prefHeight="200.0" prefWidth="100.0" spacing="15.0">
+                  <StackPane styleClass="card-slot">
+                      <ImageView fx:id="player2CardOne" fitHeight="150.0" fitWidth="109.0" pickOnBounds="true" preserveRatio="true" visible="false"/>
+                  </StackPane>
+                  <StackPane styleClass="card-slot">
+                      <ImageView fx:id="player2CardTwo" fitHeight="150.0" fitWidth="109.0" pickOnBounds="true" preserveRatio="true" visible="false"/>
+                  </StackPane>
+                  <StackPane styleClass="card-slot">
+                      <ImageView fx:id="player2CardThree" fitHeight="150.0" fitWidth="109.0" pickOnBounds="true" preserveRatio="true" visible="false"/>
+                  </StackPane>
+              </HBox>
+              <Label fx:id="player2Result" styleClass="player-result"/>
+          </VBox>
+        </children>
+    </HBox>
+
+</VBox>

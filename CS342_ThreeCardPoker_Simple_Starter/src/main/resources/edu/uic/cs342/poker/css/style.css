@@ -1,0 +1,285 @@
+.root {
+    -pk-bg: #f4f1e8; /* warm ivory page background        */
+    -pk-surface: #ffffff; /* text fields, panels               */
+    -pk-border: #d6cfbd;
+    -pk-text: #1e2a24;
+    -pk-text-muted: #66706a;
+
+    -pk-primary: #1f6f43; /* casino green buttons              */
+    -pk-primary-hover: #268453;
+    -pk-primary-pressed: #17573a;
+    -pk-on-primary: #ffffff;
+
+    -pk-secondary: #e4dfd1; /* Back / Quit / Fold style buttons  */
+    -pk-secondary-hover: #d9d3c2;
+    -pk-secondary-pressed: #cbc4b0;
+    -pk-on-secondary: #1e2a24;
+
+    -pk-gold: #c9a227; /* highlights, focus, table buttons  */
+    -pk-gold-hover: #d6b03a;
+    -pk-gold-pressed: #b08c1c;
+    -pk-on-gold: #1e1a0c;
+    -pk-shadow: rgba(0, 0, 0, 0.18);
+
+    /* Game board sits on the felt image, so it keeps light text in both themes. */
+    -pk-felt-slot: #1A8A3B; /* matches the felt in CardTable.png  */
+    -pk-felt-text: #fdfbf3;
+    -pk-felt-muted: #cfe6d6;
+    -pk-felt-money: #f3d36b;
+
+    /* ---- Hook into Modena so built-in controls follow the palette --- */
+    -fx-base: #ebe6d8;
+    -fx-background: -pk-bg;
+    -fx-control-inner-background: -pk-surface;
+    -fx-accent: -pk-primary;
+    -fx-focus-color: -pk-gold;
+    -fx-faint-focus-color: transparent;
+    -fx-dark-text-color: -pk-text;
+    -fx-mid-text-color: -pk-text;
+
+    -fx-font-size: 14px;
+}
+
+.welcome-root,
+.screen {
+    -fx-background-color: -pk-bg;
+    -fx-padding: 24;
+    -fx-spacing: 16;
+}
+
+.label {
+    -fx-text-fill: -pk-text;
+}
+
+.welcome-label {
+    -fx-font-size: 40px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -pk-primary;
+    -fx-effect: dropshadow(gaussian, -pk-shadow, 4, 0, 0, 2);
+    -fx-padding: 0 0 12 0;
+}
+
+.screen-title {
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.muted {
+    -fx-text-fill: -pk-text-muted;
+}
+
+/* Main-menu buttons all share one width so the column lines up. */
+.welcome-root .button {
+    -fx-min-width: 220;
+}
+
+.button,
+.toggle-button {
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+    -fx-padding: 6px 18px;
+    -fx-background-color: -pk-primary;
+    -fx-background-radius: 8;
+    -fx-background-insets: 0;
+    -fx-border-color: transparent;
+    -fx-border-width: 2;
+    -fx-border-radius: 8;
+    -fx-text-fill: -pk-on-primary;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, -pk-shadow, 6, 0, 0, 2);
+}
+
+.button:hover,
+.toggle-button:hover {
+    -fx-background-color: -pk-primary-hover;
+}
+
+.button:pressed,
+.toggle-button:pressed {
+    -fx-background-color: -pk-primary-pressed;
+    -fx-effect: null;
+}
+
+.button:focused,
+.toggle-button:focused {
+    -fx-border-color: -pk-gold;
+}
+
+.button:disabled,
+.toggle-button:disabled {
+    -fx-opacity: 0.45;
+    -fx-effect: null;
+}
+
+/* Secondary (less important) actions: Back, Quit, No, Fold, Main Menu. */
+.button.secondary {
+    -fx-background-color: -pk-secondary;
+    -fx-text-fill: -pk-on-secondary;
+}
+
+.button.secondary:hover {
+    -fx-background-color: -pk-secondary-hover;
+}
+
+.button.secondary:pressed {
+    -fx-background-color: -pk-secondary-pressed;
+}
+
+/* Toggle buttons (card-back picker, dark mode) */
+.toggle-button {
+    -fx-background-color: -pk-secondary;
+    -fx-text-fill: -pk-on-secondary;
+}
+
+.toggle-button:hover {
+    -fx-background-color: -pk-secondary-hover;
+}
+
+.toggle-button:selected {
+    -fx-background-color: -pk-gold;
+    -fx-text-fill: -pk-on-gold;
+}
+
+/* ==========================================================================
+   Text fields (Settings)
+   ========================================================================== */
+
+.text-field {
+    -fx-max-width: 320;
+    -fx-padding: 8 12;
+    -fx-background-color: -pk-border, -pk-surface;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 8, 7;
+    -fx-text-fill: -pk-text;
+    -fx-prompt-text-fill: -pk-text-muted;
+    -fx-highlight-fill: -pk-gold;
+    -fx-highlight-text-fill: -pk-on-gold;
+}
+
+.text-field:focused {
+    -fx-background-color: -pk-gold, -pk-surface;
+    -fx-background-insets: 0, 2;
+}
+
+/* ==========================================================================
+   Settings: card-back choices
+   ========================================================================== */
+
+.card-back-option {
+    -fx-padding: 10;
+    -fx-background-color: -pk-surface;
+    -fx-background-radius: 10;
+    -fx-border-color: -pk-border;
+    -fx-border-radius: 10;
+}
+
+.card-back-option .toggle-button {
+    -fx-font-size: 12px;
+    -fx-padding: 4px 10px;
+}
+
+/* ==========================================================================
+   Game board (felt table)
+   ========================================================================== */
+
+/* Darker felt spot under each card position on the game board. */
+.card-slot {
+    -fx-background-color: -pk-felt-slot;
+    -fx-background-radius: 12;
+    -fx-padding: 6;
+}
+
+/* Text on the felt: light with a soft shadow so it reads on the green. */
+.game-board .label {
+    -fx-text-fill: -pk-felt-text;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.65), 3, 0.3, 0, 1);
+}
+
+.game-board .turn-label {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.game-board .player-name {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.game-board .player-money {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -pk-felt-money;
+}
+
+.game-board .player-result {
+    -fx-text-fill: -pk-felt-muted;
+    -fx-wrap-text: true;
+}
+
+/* Green buttons vanish on green felt, so table buttons use gold instead. */
+.game-board .button {
+    -fx-background-color: -pk-gold;
+    -fx-text-fill: -pk-on-gold;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.45), 6, 0, 0, 2);
+}
+
+.game-board .button:hover {
+    -fx-background-color: -pk-gold-hover;
+}
+
+.game-board .button:pressed {
+    -fx-background-color: -pk-gold-pressed;
+}
+
+.game-board .button:focused {
+    -fx-border-color: -pk-felt-text;
+}
+
+.game-board .button.secondary {
+    -fx-background-color: rgba(0, 0, 0, 0.40);
+    -fx-text-fill: -pk-felt-text;
+}
+
+.game-board .button.secondary:hover {
+    -fx-background-color: rgba(0, 0, 0, 0.55);
+}
+
+.game-board .button.secondary:pressed {
+    -fx-background-color: rgba(0, 0, 0, 0.65);
+}
+
+.dealer-result {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+/* Bet slider (wide enough that the 5 / 10 / ... / 25 tick labels fit) */
+.game-board .slider {
+    -fx-pref-width: 220;
+}
+
+.slider .track {
+    -fx-background-color: rgba(0, 0, 0, 0.35);
+    -fx-background-radius: 4;
+    -fx-padding: 3;
+}
+
+.slider .thumb {
+    -fx-background-color: -pk-gold;
+    -fx-background-radius: 10;
+    -fx-padding: 9;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 4, 0, 0, 1);
+}
+
+.slider:focused .thumb {
+    -fx-background-color: -pk-felt-money;
+}
+
+.game-board .slider .axis {
+    -fx-tick-label-fill: -pk-felt-text;
+}
+
+.game-board .slider .axis .axis-tick-mark,
+.game-board .slider .axis .axis-minor-tick-mark {
+    -fx-stroke: -pk-felt-muted;
+}

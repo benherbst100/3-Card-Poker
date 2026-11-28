@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="edu.uic.cs342.poker.controller.WelcomeController"
+            prefHeight="200.0" prefWidth="200.0"
+            alignment="CENTER" styleClass="screen">
+    <Label text="Are you sure you want to exit?" styleClass="screen-title"/>
+    <Button fx:id="yes" text="Yes" onAction="#handleConfirmButton"/>
+    <Button fx:id="no" text="No" styleClass="secondary" onAction="#handleBackButton"/>
+
+</VBox>
