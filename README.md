@@ -38,4 +38,4 @@ Images of the game:
 </table>
 
 Video of the game: 
-<video src="./Media/2026-11-29 11-57-02.mkv" controls="controls" style="max-width: 730px;"></video>
+<video src="./Media/2026-11-29 11-57-02.mp4" controls="controls" style="max-width: 730px;"></video>
