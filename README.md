@@ -18,17 +18,11 @@ Requires Java 25 and Maven 3.10.2
 
 ## Demonstration
 Images of the game: 
-<div style="display: flex; gap: 16px; align-items: center;">
-  <div>
-    <p align="center">
-      <img src="./Media/Screenshot 2026-11-29 115027.png" width="200" />
-    </p>
-  </div>
-  <div>
-    <p align="center">
-      <img src="./Media/Screenshot 2026-11-29 115036.png" alt="App demo" width="200" />
-    </p>
-  </div>
-</div>
+<table>
+  <tr>
+    <td><img src="./Media/Screenshot 2026-11-29 115027.png" width="300"></td>
+    <td><img src="./Media/Screenshot 2026-11-29 115036.png" width="300"></td>
+  </tr>
+</table>
 
 Video of the game: 
