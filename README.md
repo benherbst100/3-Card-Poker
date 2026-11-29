@@ -21,12 +21,12 @@ Images of the game:
 <div style="display: flex; gap: 16px; align-items: center;">
   <div>
     <p align="center">
-      <img src="./Media/Screenshot 2026-11-29 115027.png" width="400" />
+      <img src="./Media/Screenshot 2026-11-29 115027.png" width="200" />
     </p>
   </div>
   <div>
     <p align="center">
-      <img src="./Media/Screenshot 2026-11-29 115036.png" alt="App demo" width="400" />
+      <img src="./Media/Screenshot 2026-11-29 115036.png" alt="App demo" width="200" />
     </p>
   </div>
 </div>
