@@ -24,5 +24,19 @@ Images of the game:
     <td><img src="./Media/Screenshot 2026-11-29 115036.png" width="300"></td>
   </tr>
 </table>
+<table>
+  <tr>
+    <td><img src="./Media/Screenshot 2026-11-29 115045.png" width="300"></td>
+    <td><img src="./Media/Screenshot 2026-11-29 115051.png" width="300"></td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td><img src="./Media/Screenshot 2026-11-29 115100.png" width="300"></td>
+    <td><img src="./Media/Screenshot 2026-11-29 115116.png" width="300"></td>
+  </tr>
+</table>
 
 Video of the game: 
+<video src="./Media/2026-11-29 11-57-02.mkv" controls="controls" style="max-width: 730px;">
+</video>
