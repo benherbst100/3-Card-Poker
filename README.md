@@ -38,4 +38,4 @@ Images of the game:
 </table>
 
 Video of the game: 
-<video src="https://github.com/benherbst100/3-Card-Poker/raw/refs/heads/main/Media/2026-11-29%2011-57-02.mp4" controls="controls" style="max-width: 730px;"></video>
+[<video src="https://github.com/benherbst100/3-Card-Poker/raw/refs/heads/main/Media/2026-11-29%2011-57-02.mp4" controls="controls" style="max-width: 730px;"></video>](https://github.com/user-attachments/assets/218a94ec-a41f-48b4-b74f-437b65086db1)
